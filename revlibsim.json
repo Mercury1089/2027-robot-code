@@ -1,0 +1,373 @@
+{
+  "battery": {
+    "nominalVolts": 12,
+    "resistanceOhms": 0.019999999552965164
+  },
+  "bus": {"fidelity": "realistic"},
+  "devices": [{
+    "bus": 0,
+    "canId": 1,
+    "config": {
+      "links": [],
+      "noise": {
+        "absoluteEncoder": {
+          "mode": "default",
+          "stdDev": 0
+        },
+        "altEncoder": {
+          "mode": "default",
+          "stdDev": 0
+        },
+        "analog": {
+          "mode": "default",
+          "stdDev": 0
+        },
+        "primaryEncoder": {
+          "mode": "default",
+          "stdDev": 0
+        }
+      },
+      "plant": {
+        "gearRatio": 1,
+        "inertiaKgM2": 0,
+        "lengthM": 0.5,
+        "load": 0,
+        "massKg": 1,
+        "model": "motorShaft",
+        "radiusM": 0.05000000074505806,
+        "travelLimits": {
+          "enabled": false,
+          "max": 1,
+          "min": 0
+        }
+      },
+      "simulateHeating": false,
+      "window": {
+        "poppedOutTabs": [],
+        "sensorLinksOpen": false,
+        "visualization": true
+      }
+    },
+    "windowOpen": false
+  }, {
+    "bus": 0,
+    "canId": 2,
+    "config": {
+      "links": [],
+      "noise": {
+        "absoluteEncoder": {
+          "mode": "default",
+          "stdDev": 0
+        },
+        "altEncoder": {
+          "mode": "default",
+          "stdDev": 0
+        },
+        "analog": {
+          "mode": "default",
+          "stdDev": 0
+        },
+        "primaryEncoder": {
+          "mode": "default",
+          "stdDev": 0
+        }
+      },
+      "plant": {
+        "gearRatio": 1,
+        "inertiaKgM2": 0,
+        "lengthM": 0.5,
+        "load": 0,
+        "massKg": 1,
+        "model": "motorShaft",
+        "radiusM": 0.05000000074505806,
+        "travelLimits": {
+          "enabled": false,
+          "max": 1,
+          "min": 0
+        }
+      },
+      "simulateHeating": false,
+      "window": {
+        "poppedOutTabs": [],
+        "sensorLinksOpen": false,
+        "visualization": true
+      }
+    },
+    "windowOpen": false
+  }, {
+    "bus": 0,
+    "canId": 3,
+    "config": {
+      "links": [],
+      "noise": {
+        "absoluteEncoder": {
+          "mode": "default",
+          "stdDev": 0
+        },
+        "altEncoder": {
+          "mode": "default",
+          "stdDev": 0
+        },
+        "analog": {
+          "mode": "default",
+          "stdDev": 0
+        },
+        "primaryEncoder": {
+          "mode": "default",
+          "stdDev": 0
+        }
+      },
+      "plant": {
+        "gearRatio": 1,
+        "inertiaKgM2": 0,
+        "lengthM": 0.5,
+        "load": 0,
+        "massKg": 1,
+        "model": "motorShaft",
+        "radiusM": 0.05000000074505806,
+        "travelLimits": {
+          "enabled": false,
+          "max": 1,
+          "min": 0
+        }
+      },
+      "simulateHeating": false,
+      "window": {
+        "poppedOutTabs": [],
+        "sensorLinksOpen": false,
+        "visualization": true
+      }
+    },
+    "windowOpen": false
+  }, {
+    "bus": 0,
+    "canId": 4,
+    "config": {
+      "links": [],
+      "noise": {
+        "absoluteEncoder": {
+          "mode": "default",
+          "stdDev": 0
+        },
+        "altEncoder": {
+          "mode": "default",
+          "stdDev": 0
+        },
+        "analog": {
+          "mode": "default",
+          "stdDev": 0
+        },
+        "primaryEncoder": {
+          "mode": "default",
+          "stdDev": 0
+        }
+      },
+      "plant": {
+        "gearRatio": 1,
+        "inertiaKgM2": 0,
+        "lengthM": 0.5,
+        "load": 0,
+        "massKg": 1,
+        "model": "motorShaft",
+        "radiusM": 0.05000000074505806,
+        "travelLimits": {
+          "enabled": false,
+          "max": 1,
+          "min": 0
+        }
+      },
+      "simulateHeating": false,
+      "window": {
+        "poppedOutTabs": [],
+        "sensorLinksOpen": false,
+        "visualization": true
+      }
+    },
+    "windowOpen": false
+  }, {
+    "bus": 0,
+    "canId": 5,
+    "config": {
+      "links": [],
+      "noise": {
+        "absoluteEncoder": {
+          "mode": "default",
+          "stdDev": 0
+        },
+        "altEncoder": {
+          "mode": "default",
+          "stdDev": 0
+        },
+        "analog": {
+          "mode": "default",
+          "stdDev": 0
+        },
+        "primaryEncoder": {
+          "mode": "default",
+          "stdDev": 0
+        }
+      },
+      "plant": {
+        "gearRatio": 1,
+        "inertiaKgM2": 0,
+        "lengthM": 0.5,
+        "load": 0,
+        "massKg": 1,
+        "model": "motorShaft",
+        "radiusM": 0.05000000074505806,
+        "travelLimits": {
+          "enabled": false,
+          "max": 1,
+          "min": 0
+        }
+      },
+      "simulateHeating": false,
+      "window": {
+        "poppedOutTabs": [],
+        "sensorLinksOpen": false,
+        "visualization": true
+      }
+    },
+    "windowOpen": false
+  }, {
+    "bus": 0,
+    "canId": 6,
+    "config": {
+      "links": [],
+      "noise": {
+        "absoluteEncoder": {
+          "mode": "default",
+          "stdDev": 0
+        },
+        "altEncoder": {
+          "mode": "default",
+          "stdDev": 0
+        },
+        "analog": {
+          "mode": "default",
+          "stdDev": 0
+        },
+        "primaryEncoder": {
+          "mode": "default",
+          "stdDev": 0
+        }
+      },
+      "plant": {
+        "gearRatio": 1,
+        "inertiaKgM2": 0,
+        "lengthM": 0.5,
+        "load": 0,
+        "massKg": 1,
+        "model": "motorShaft",
+        "radiusM": 0.05000000074505806,
+        "travelLimits": {
+          "enabled": false,
+          "max": 1,
+          "min": 0
+        }
+      },
+      "simulateHeating": false,
+      "window": {
+        "poppedOutTabs": [],
+        "sensorLinksOpen": false,
+        "visualization": true
+      }
+    },
+    "windowOpen": false
+  }, {
+    "bus": 0,
+    "canId": 7,
+    "config": {
+      "links": [],
+      "noise": {
+        "absoluteEncoder": {
+          "mode": "default",
+          "stdDev": 0
+        },
+        "altEncoder": {
+          "mode": "default",
+          "stdDev": 0
+        },
+        "analog": {
+          "mode": "default",
+          "stdDev": 0
+        },
+        "primaryEncoder": {
+          "mode": "default",
+          "stdDev": 0
+        }
+      },
+      "plant": {
+        "gearRatio": 1,
+        "inertiaKgM2": 0,
+        "lengthM": 0.5,
+        "load": 0,
+        "massKg": 1,
+        "model": "motorShaft",
+        "radiusM": 0.05000000074505806,
+        "travelLimits": {
+          "enabled": false,
+          "max": 1,
+          "min": 0
+        }
+      },
+      "simulateHeating": false,
+      "window": {
+        "poppedOutTabs": [],
+        "sensorLinksOpen": false,
+        "visualization": true
+      }
+    },
+    "windowOpen": false
+  }, {
+    "bus": 0,
+    "canId": 8,
+    "config": {
+      "links": [],
+      "noise": {
+        "absoluteEncoder": {
+          "mode": "default",
+          "stdDev": 0
+        },
+        "altEncoder": {
+          "mode": "default",
+          "stdDev": 0
+        },
+        "analog": {
+          "mode": "default",
+          "stdDev": 0
+        },
+        "primaryEncoder": {
+          "mode": "default",
+          "stdDev": 0
+        }
+      },
+      "plant": {
+        "gearRatio": 1,
+        "inertiaKgM2": 0,
+        "lengthM": 0.5,
+        "load": 0,
+        "massKg": 1,
+        "model": "motorShaft",
+        "radiusM": 0.05000000074505806,
+        "travelLimits": {
+          "enabled": false,
+          "max": 1,
+          "min": 0
+        }
+      },
+      "simulateHeating": false,
+      "window": {
+        "poppedOutTabs": [],
+        "sensorLinksOpen": false,
+        "visualization": true
+      }
+    },
+    "windowOpen": false
+  }],
+  "noise": {
+    "onByDefault": true,
+    "seedSetByUser": false
+  },
+  "version": 2
+}
