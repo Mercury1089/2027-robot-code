@@ -1,4 +1,4 @@
-package frc.robot.opmodes;
+package frc.robot.opmodes.auto;
 
 import static org.wpilib.units.Units.Seconds;
 

@@ -1,4 +1,4 @@
-package frc.robot.opmodes;
+package frc.robot.opmodes.teleop;
 
 import org.wpilib.opmode.OpMode;
 import org.wpilib.opmode.Teleop;

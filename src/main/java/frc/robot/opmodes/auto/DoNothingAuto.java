@@ -1,4 +1,4 @@
-package frc.robot.opmodes;
+package frc.robot.opmodes.auto;
 
 import org.wpilib.opmode.Autonomous;
 import org.wpilib.opmode.OpMode;
